@@ -4,6 +4,7 @@ title: SpeedyIndex Notes
 ---
 Short technical notes: how to check whether a URL is indexed in Google and Bing, how to work with the SpeedyIndex API, and what to do when a backlink donor page is missing from the index.
 
+- [Clean a URL list before an index check: UTM tags, duplicates and trailing slashes](/clean-url-list-before-index-check/)
 - [How to check a website's backlinks: find them, then verify them](/how-to-check-a-websites-backlinks/)
 - [SEO audit là gì? Hạng mục kiểm tra và quy trình](/seo-audit-la-gi/)
 - [Claude SEO: connect MCP servers and run checks in Claude](/claude-seo/)
